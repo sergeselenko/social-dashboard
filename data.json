@@ -10,10 +10,10 @@
    "color": "#d62976",
    "followers": 982,
    "fDelta": null,
-   "followersNote": "982 followers · IG CLI + Metricool read Dec 1, 2026",
+   "followersNote": "982 followers · IG CLI + Metricool read Dec 2, 2026",
    "views": 982,
    "viewsText": null,
-   "viewsLabel": "Followers · IG CLI read Dec 1",
+   "viewsLabel": "Followers · IG CLI read Dec 2",
    "eng": null,
    "posts": 1,
    "trend": [
@@ -49,16 +49,17 @@
     8480,
     8198,
     7871,
-    7562
+    7562,
+    7355
    ],
    "trendLabel": "Views · daily",
    "about": "Reels, the morning setup carousel, and Stories. The carousel and the evening video both land here daily; Facebook copies arrive via a manual Instagram share.",
-   "note": "IG CLI read Dec 1, 2026: 982 followers — CLI author field and Metricool agree (the Update 17 endpoint gap did not manifest for the sixth straight sweep); own-stories empty. Nov 25 post 100 -> 109 (all follower), roster 70 -> 77, Models 90 -> 93, social-loop carousel 61 -> 64, Grokbot video 170 -> 171 CLI (172 Metricool), Whole Loop 118 -> 119. Agent video aged out of the 14-day CLI window; its last read (247, saves 4) stands. No new IG post since Nov 25.",
+   "note": "IG CLI read Dec 2, 2026: 982 followers — CLI profile endpoint, CLI author field and Metricool all agree (the Update 17 endpoint gap did not manifest for the seventh straight sweep); own-stories empty. Nov 25 post 109 -> 118 (all follower), Whole Loop 119 -> 120, social-loop carousel 64 -> 66 (Postiz/Metricool; aged out of CLI window), Models 93 and roster 77 flat, Grokbot reel 171 CLI / 172 Metricool.",
    "recent": [
     {
      "t": "Grokbot structure post: If you're building agents in Grokbot and starting to notice the friction (Nov 25)",
      "when": "Wed, Nov 25",
-     "views": 110,
+     "views": 119,
      "likes": 1,
      "comments": 0,
      "shares": 0,
@@ -100,16 +101,16 @@
    "color": "#0a66c2",
    "followers": 2090,
    "fDelta": null,
-   "followersNote": "2,090 followers · governing (Metricool shows 2,093 on Dec 1; movement unconfirmed)",
+   "followersNote": "2,090 followers · governing (Metricool shows 2,093 on Dec 2; movement unconfirmed)",
    "views": null,
    "viewsText": "50 posts",
-   "viewsLabel": "Per-post impressions · through Nov 30",
+   "viewsLabel": "Per-post impressions · through Dec 1",
    "eng": null,
    "posts": 4,
    "trend": null,
    "trendLabel": null,
    "about": "Lead surface: the morning carousel and the evening video both post here on production days, as two differentiated posts. Native video uploads only. Postiz returns no analytics for the personal profile — figures are read manually in the LinkedIn app.",
-   "note": "Per-post data from Metricool (period Nov 1-30), backfilled Dec 1, 2026. NEW native post Nov 30: 'Which part of your business would you want AI to handle in 2027?' — 18 impressions at first read (not in Postiz). Grokbot video 69 -> 71 imp / 16 -> 18 VV; Models 70, Nov 25 post 96, Nov 24 native 221, Thanksgiving 33, roster 54, Whole Loop 52 all flat. Roofing post holds at 41 impressions for a fifth straight sweep (series 50 -> 40 -> 27 -> 41 x5). Agent video 9.47K imp / 3.04K VV is the paid boost. LinkedIn personal via Postiz still returns empty — Metricool governs.",
+   "note": "Per-post data from Metricool (period Nov 2–Dec 1), backfilled Dec 2, 2026; sync banner present on LinkedIn. Every row flat vs Dec 1: Nov 30 native post 18 imp, Grokbot video 71 imp / 18 VV, Models 70, Nov 25 post 96, Nov 24 native 221, Thanksgiving 33, roster 54, Whole Loop 52 / 13 VV, social-loop 36, roofing 41 (holds at 41 for a sixth straight sweep).",
    "recent": [
     {
      "t": "AI in 2027 question post: Which part of your business would you want AI to handle in 2027? (Nov 30)",
@@ -156,10 +157,10 @@
    "color": "#0a66c2",
    "followers": 1,
    "fDelta": null,
-   "followersNote": "1 follower · Metricool (Selenko Page brand) read Dec 1, 2026",
+   "followersNote": "1 follower · Metricool (Selenko Page brand) read Dec 2, 2026",
    "views": 1,
    "viewsText": null,
-   "viewsLabel": "Followers · Metricool (Selenko Page brand) read Dec 1",
+   "viewsLabel": "Followers · Metricool (Selenko Page brand) read Dec 2",
    "eng": null,
    "posts": 1,
    "trend": [
@@ -204,11 +205,12 @@
     0,
     0,
     0,
-    2
+    2,
+    0
    ],
    "trendLabel": "Page Views · daily",
    "about": "Mirrors the personal profile's production slate — morning carousel and evening video on production days.",
-   "note": "Metricool Selenko Page brand read Dec 1, 2026 (period Nov 1-30; sync banner cleared before figures were taken): 1 follower. Every per-post row flat vs Nov 30: Nov 25 post 3 imp, Models 3, Agent video 3, Grokbot 6 / 1 click, social-loop 6 / 1 click, roster 2, Whole Loop 2. Roofing (Nov 12) still the Page's strongest row: 12 imp / 1 reaction / 2 comments / 9 clicks.",
+   "note": "Metricool Selenko Page brand read Dec 2, 2026 (period Nov 2–Dec 1; sync banner present on LinkedIn): 1 follower. Every per-post row flat vs Dec 1: Nov 25 post 3 imp, Models 3, Agent video 3, Grokbot 6 / 1 click, social-loop 6 / 1 click, roster 2, Whole Loop 2, roofing 12 imp / 1 reaction / 2 comments / 9 clicks (still the Page's strongest row).",
    "recent": [
     {
      "t": "Grokbot structure post: If you're building agents in Grokbot and starting to notice the friction (Nov 25)",
@@ -255,10 +257,10 @@
    "color": "#1877f2",
    "followers": 5,
    "fDelta": null,
-   "followersNote": "5 followers · Metricool read Dec 1, 2026",
+   "followersNote": "5 followers · Metricool read Dec 2, 2026",
    "views": 242,
    "viewsText": null,
-   "viewsLabel": "Page views (top post) · FB CLI read Dec 1",
+   "viewsLabel": "Page views (top post) · FB CLI read Dec 2",
    "eng": null,
    "posts": 1,
    "trend": [
@@ -303,11 +305,12 @@
     0,
     0,
     3,
+    0,
     0
    ],
    "trendLabel": "Page Impressions · daily",
    "about": "Posts arrive via a manual Instagram share (auto-share is unreliable). Page posts are also shared to the Page's own story.",
-   "note": "FB CLI read Dec 1, 2026 (lifetime, fully paginated, 28 posts in LAST_28D; two Nov 3-4 posts aged out): Nov 25 post 1 -> 13 views / 2 unique (a 13x ratio on a +12 absolute move — Page counter lag catch-up, in line with sibling posts at 8-18 views); Models 8 -> 10, roster 8 -> 10, social-loop carousel 14 -> 15, Agent carousel 16 -> 17, Listing carousel 22 -> 23. Everything else flat, including Agent video 242/219 and Second Brain video 238/213. Reactions/comments/shares 0 on all 28 posts as returned; the slate's only CLI-shown save remains Recreate at 1.",
+   "note": "FB CLI read Dec 2, 2026 (lifetime, fully paginated, 26 posts in LAST_28D; two Nov 5 posts aged out): every Page post flat vs Dec 1 — Nov 25 post 13/2, Models 10/3, roster 10/2, social-loop 15/3, Agent video 242/219, Grokbot 18/12, Whole Loop 14/10. Reactions/comments/shares 0 on all 26 posts; the slate's only CLI-shown save remains Recreate at 1.",
    "recent": [
     {
      "t": "Grokbot structure post: If you're building agents in Grokbot and starting to notice the friction (Nov 25)",
@@ -354,10 +357,10 @@
    "color": "#8a8f98",
    "followers": 269,
    "fDelta": null,
-   "followersNote": "269 followers · Metricool read Dec 1, 2026",
-   "views": 6390,
+   "followersNote": "269 followers · Metricool read Dec 2, 2026",
+   "views": 6391,
    "viewsText": null,
-   "viewsLabel": "Account Views (Postiz) · Dec 1",
+   "viewsLabel": "Account Views (Postiz) · Dec 2",
    "eng": null,
    "posts": 1,
    "trend": [
@@ -393,11 +396,12 @@
     6348,
     6378,
     6387,
-    6390
+    6390,
+    6391
    ],
    "trendLabel": "Account Views (Postiz) · daily",
    "about": "Evening videos only, posted as direct posts so a chosen cover frame can be set from the posting sheet's timestamp.",
-   "note": "Followers 269 (flat, Metricool). Models FLAT at 490 for a second day (Postiz and Metricool agree, likes 4). Grokbot video 106 -> 108 (+2); Nov 25 post 139 flat; roster 135, Whole Loop 192, Agent video 75 flat. No new TikTok post since Nov 25.",
+   "note": "Followers 269 (flat, Metricool). All recent TikTok legs flat Dec 2: Models 490 for a third day (Postiz and Metricool agree, likes 4), Grokbot video 108, Nov 25 post 139, roster 135, Whole Loop 192, Agent video 75. No new TikTok post since Nov 25.",
    "recent": [
     {
      "t": "Grokbot structure post: If you're building agents in Grokbot and starting to notice the friction (Nov 25)",
@@ -447,7 +451,7 @@
    "followersNote": "34 subscribers · flat",
    "views": 34,
    "viewsText": null,
-   "viewsLabel": "Subscribers · Studio read Dec 1",
+   "viewsLabel": "Subscribers · Studio read Dec 2",
    "eng": null,
    "posts": null,
    "trend": [
@@ -490,11 +494,12 @@
     2,
     2,
     3,
-    0
+    0,
+    2
    ],
    "trendLabel": "Estimated Minutes Watched · daily",
    "about": "Shorts post through YouTube Studio while the Postiz connection is down; the 'Selenko Uploads' Google Cloud route is in setup. Designed covers are set manually in Studio.",
-   "note": "YouTube Studio read Dec 1, 2026, Advanced mode lifetime through Nov 30: 34 subscribers (unchanged). Whole Loop 146 -> 147 (+1, likes 4); Grokbot 80 flat, Agent video 44 flat, Workshop V2 60 flat. Duration anomalies flagged unreliable on Whole Loop (238.2%) and Agent (1,269.6%); views/watch hours are load-bearing. No new comments since Nov 30, 5:37 AM ET; Held queue empty. Notebook 344, Recreate 309, Short 01 204 stand at last reads.",
+   "note": "YouTube Studio read Dec 2, 2026, Advanced mode lifetime through Dec 1: 34 subscribers (unchanged). Whole Loop 147 -> 149 (+2, likes 4); Grokbot 80 flat, Agent video 44 flat, Workshop V2 60 flat. Duration anomalies flagged unreliable on Whole Loop (234.0%) and Agent (1,269.6%); views/watch hours govern. No new comments since Dec 1, 5:37 AM ET; held queue empty.",
    "recent": [
     {
      "t": "Grokbot video: Do You Want AI Agents to Run Your Real Estate Business? (Nov 19)",
@@ -508,10 +513,10 @@
     {
      "t": "Whole Loop video: One post isn't one job. It's three. (Nov 18)",
      "when": "Wed, Nov 18",
-     "views": 147,
+     "views": 149,
      "likes": 4,
-     "comments": null,
-     "shares": null,
+     "comments": 1,
+     "shares": 1,
      "saves": null
     },
     {
@@ -542,9 +547,9 @@
    "followers": 147,
    "fDelta": null,
    "followersNote": "147 followers · last verified Nov 6, 2026 (not re-read)",
-   "views": 559,
+   "views": 538,
    "viewsText": null,
-   "viewsLabel": "Profile views (Postiz) · read Dec 1",
+   "viewsLabel": "Profile views (Postiz) · read Dec 2",
    "eng": null,
    "posts": 1,
    "trend": [
@@ -585,7 +590,8 @@
     607,
     599,
     587,
-    559
+    559,
+    538
    ],
    "trendLabel": "Impressions · daily",
    "about": "Evening videos. No thumbnail support through Postiz — the video's own frame carries the cover.",
@@ -636,7 +642,7 @@
   "platform": "Meta (Facebook & Instagram)",
   "status": "Active",
   "since": "Nov 2, 2026",
-  "windowLabel": "Nov 2 – Dec 1, 2026",
+  "windowLabel": "Nov 2 – Dec 2, 2026",
   "spend": 36.32,
   "impressions": 2811,
   "reach": 2371,
@@ -690,13 +696,13 @@
   "signupClicks": null,
   "contactClicks": null,
   "gsc": {
-   "impressions": 53,
+   "impressions": 50,
    "clicks": 3,
-   "windowLabel": "Nov 3 – Dec 1, 2026",
+   "windowLabel": "Nov 4 – Dec 2, 2026",
    "topQuery": "selenko",
-   "topQueryImpressions": 29
+   "topQueryImpressions": 27
   },
-  "note": "Main selenko.com GA4 is stale — the current site build carries no GA4 tag (50 historical sessions, Aug 1 – Nov 5). The Trades property above is the live one. Search Console: 53 impressions · 3 clicks · Nov 3 – Dec 1, 2026 · top query 'selenko' (29 impressions)."
+  "note": "Main selenko.com GA4 is stale — the current site build carries no GA4 tag (50 historical sessions, Aug 1 – Nov 5). The Trades property above is the live one. Search Console: 50 impressions · 3 clicks · Nov 4 – Dec 2, 2026 · top query 'selenko' (27 impressions)."
  },
  "kpis": [
   {
