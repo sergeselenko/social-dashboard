@@ -1,6 +1,6 @@
 {
- "updatedLabel": "Thu, Nov 5, 2026 · 7:47 AM ET",
- "postsDateLabel": "Wednesday, Dec 16",
+ "updatedLabel": "Thu, Nov 5, 2026 · 7:46 AM ET",
+ "postsDateLabel": "Friday, Dec 18",
  "postsFoot": "Story shares (Instagram/Facebook Stories on Nov 4) are tracked separately and are not credited to these posts' own performance in the ~Nov 13 plan verdict.",
  "channels": [
   {
@@ -8,12 +8,12 @@
    "name": "Instagram",
    "handle": "@serge.osaulenko",
    "color": "#d62976",
-   "followers": 983,
+   "followers": 982,
    "fDelta": null,
-   "followersNote": "983 followers · IG CLI + Metricool read Dec 18, 2026",
-   "views": 165,
+   "followersNote": "982 followers · IG CLI + Metricool read Dec 19, 2026",
+   "views": 257,
    "viewsText": null,
-   "viewsLabel": "Views (Postiz) · Dec 18",
+   "viewsLabel": "Views (Postiz) · Dec 19",
    "eng": null,
    "posts": 1,
    "trend": [
@@ -66,16 +66,17 @@
     130,
     139,
     149,
-    165
+    165,
+    257
    ],
    "trendLabel": "Views · daily",
    "about": "Reels, the morning setup carousel, and Stories. The carousel and the evening video both land here daily; Facebook copies arrive via a manual Instagram share.",
-   "note": "IG CLI read Dec 18, 2026: 983 followers flat — CLI and Metricool agree (Update 17 gap absent, 23rd straight sweep). Dec 14 post 136 -> 153 views / 99 viewers / 2 likes, all follower per CLI. Stellar MLS 80 -> 82. Post count 557 flat. No new post; own-stories none active.",
+   "note": "IG CLI read Dec 19, 2026: 982 followers (-1; CLI profile, CLI author field and Metricool all agree — Update 17 gap absent, 24th straight sweep). Dec 14 post 153 -> 156 views / 99 viewers / 2 likes, all follower. Stellar MLS 82 flat. Post count 557 flat. NEW STORY Dec 18, 12:21 PM ET (crossposted to Facebook): 86 views / 76 viewers / 2 likes, all follower, active at pull time; subject not identified by this route, no story-assisted annotation (shares paused).",
    "recent": [
     {
      "t": "\"Is it actually a failure to be on this list?\" post (Dec 14)",
      "when": "Mon, Dec 14",
-     "views": 153,
+     "views": 156,
      "likes": 2,
      "comments": null,
      "shares": null,
@@ -117,16 +118,16 @@
    "color": "#0a66c2",
    "followers": 2090,
    "fDelta": null,
-   "followersNote": "2,090 followers · governing (Metricool shows 2,105 on Dec 18; movement unconfirmed)",
+   "followersNote": "2,090 followers · governing (Metricool shows 2,105 on Dec 19; movement unconfirmed)",
    "views": null,
    "viewsText": "55 posts",
-   "viewsLabel": "Per-post impressions · through Dec 17",
+   "viewsLabel": "Per-post impressions · through Dec 18",
    "eng": null,
-   "posts": 3,
+   "posts": 2,
    "trend": null,
    "trendLabel": null,
    "about": "Lead surface: the morning carousel and the evening video both post here on production days, as two differentiated posts. Native video uploads only. Postiz returns no analytics for the personal profile — figures are read manually in the LinkedIn app.",
-   "note": "Per-post data from Metricool (period Nov 18-Dec 17), backfilled Dec 18, 2026; no sync banner on final reads. Dec 16 post 45 -> 54 impressions (comments 0 -> 2); Dec 14 post 192 -> 197; Duet 105 -> 106; Dec 3 interview 26.18K as shown (no exact count). NO decreased counters — second straight clean settled read. Nov 17 social-loop row aged out of the period (last read 41 stands). LinkedIn personal via Postiz still empty — Metricool governs.",
+   "note": "Per-post data from Metricool (period Nov 19-Dec 18), backfilled Dec 19, 2026. Dec 14 post 197 -> 199 impressions; HomeroomRE 88 -> 98; Grokbot video 84 imp / 27 VV; Dec 3 interview 26.18K as shown. Dec 16 post read 50 as shown, DOWN from 54 — a decreased cumulative counter (Update 28 gap pattern); the dashboard keeps 54, the decreased figure was not overwritten. Dec 2 HomeroomRE VV read 0 as shown vs 18 prior — recorded as shown, not reconciled, dashboard VV stands.",
    "recent": [
     {
      "t": "Facebook personal post: 90% of people think AI is stupid… (Dec 16)",
@@ -140,7 +141,7 @@
     {
      "t": "\"Is it actually a failure to be on this list?\" post (Dec 14)",
      "when": "Mon, Dec 14",
-     "views": 197,
+     "views": 199,
      "likes": null,
      "comments": null,
      "shares": null,
@@ -173,10 +174,10 @@
    "color": "#0a66c2",
    "followers": 1,
    "fDelta": null,
-   "followersNote": "1 follower · Metricool read Dec 17, 2026",
+   "followersNote": "1 follower · Metricool read Dec 18, 2026",
    "views": null,
    "viewsText": "32 posts",
-   "viewsLabel": "Per-post impressions · through Dec 17",
+   "viewsLabel": "Per-post impressions · through Dec 18",
    "eng": null,
    "posts": null,
    "trend": [
@@ -238,11 +239,12 @@
     3,
     0,
     0,
+    0,
     0
    ],
    "trendLabel": "Page Views · daily",
    "about": "Mirrors the personal profile's production slate — morning carousel and evening video on production days.",
-   "note": "LinkedIn Selenko Page via Metricool Selenko Page brand (period Nov 18-Dec 17), backfilled Dec 18, 2026; 6 rows shown, all impressions flat (HomeroomRE 4 imp / 2 VV; Grokbot video 6 imp / 1 click / 1 VV). The Nov 17 social-loop Page row aged out of the period — last read (6 imp / 1 click) stands. Follower total 1 as shown (settled; first load showed 0 while loading, not a count).",
+   "note": "LinkedIn Selenko Page via Metricool Selenko Page brand (period Nov 19-Dec 18), backfilled Dec 19, 2026, sync banner present: 5 rows, all impressions flat (HomeroomRE 4 imp / 2 VV; Grokbot video 6 imp / 1 click / 1 VV; Grokbot structure 3; Models 3; roster 2). Followers 1 as shown.",
    "recent": [
     {
      "t": "HomeroomRE launch video: Ten years of real estate knowledge, packaged into a team that runs your whole real estate practice (Dec 2)",
@@ -289,12 +291,12 @@
    "color": "#1877f2",
    "followers": 5,
    "fDelta": null,
-   "followersNote": "5 followers · Metricool read Dec 18, 2026",
+   "followersNote": "5 followers · Metricool read Dec 19, 2026",
    "views": 28,
    "viewsText": null,
-   "viewsLabel": "Page views (top post) · FB CLI read Dec 18",
+   "viewsLabel": "Page views (top post) · FB CLI read Dec 19",
    "eng": null,
-   "posts": 1,
+   "posts": null,
    "trend": [
     0,
     0,
@@ -354,11 +356,11 @@
     246,
     372,
     413,
-    67
+    179
    ],
    "trendLabel": "Page Impressions · daily",
    "about": "Posts arrive via a manual Instagram share (auto-share is unreliable). Page posts are also shared to the Page's own story.",
-   "note": "FB CLI read Dec 18, 2026 (lifetime, 4 posts in LAST_28D — the Nov 20 photo aged out; last read 14/3 stands): Dec 14 Page item 14/3 flat; HomeroomRE 28/24 flat; Nov 25 photo 20/3; Nov 21 photo 16/4 (clicks 1). Reactions/comments/shares reported 0 on all 4; saves 0 on all.",
+   "note": "FB CLI read Dec 19, 2026 (lifetime, 3 posts in LAST_28D — the Nov 21 photo aged out; last read 16/4 stands): Dec 14 Page item 14/3 flat; HomeroomRE 28/24 flat; Nov 25 photo 20/3 flat. Reactions/comments/shares reported 0 on all 3; saves 0 on all.",
    "recent": [
     {
      "t": "Facebook personal post: If you've used AI to make website or app show it off in the comment! (Dec 11)",
@@ -405,10 +407,10 @@
    "color": "#8a8f98",
    "followers": 269,
    "fDelta": null,
-   "followersNote": "269 followers · Metricool read Dec 17, 2026 (as shown)",
+   "followersNote": "269 followers · Metricool read Dec 18, 2026 (as shown)",
    "views": 6385,
    "viewsText": null,
-   "viewsLabel": "Account Views (Postiz) · Dec 18",
+   "viewsLabel": "Account Views (Postiz) · Dec 19",
    "eng": null,
    "posts": null,
    "trend": [
@@ -461,11 +463,12 @@
     6383,
     6383,
     6384,
+    6385,
     6385
    ],
    "trendLabel": "Account Views (Postiz) · daily",
    "about": "Evening videos only, posted as direct posts so a chosen cover frame can be set from the posting sheet's timestamp.",
-   "note": "Followers 269 as shown in Metricool Dec 18, 2026 (flat). HomeroomRE 96 flat (Postiz governs). Metricool's TikTok list is BACK on governing figures today (Models 490, Whole Loop 192, roster 135, Grokbot video 108, HomeroomRE 96; Grokbot structure 141 as shown, +1) — the alternating shifted-basis pattern continues (shifted Dec 13/15/17, governing Dec 14/16/18).",
+   "note": "Followers 269 as shown in Metricool Dec 19, 2026 (flat). HomeroomRE 96 flat (Postiz governs). Metricool's TikTok list SHIFTED again today (HomeroomRE 24 as shown vs 96 governing; Grokbot video 215 vs 108) — the alternating pattern continues (governing Dec 14/16/18, shifted Dec 13/15/17/19); shifted values recorded in the sweep tables only, no dashboard TikTok row overwritten from them.",
    "recent": [
     {
      "t": "HomeroomRE launch video: Ten years of real estate knowledge, packaged into a team that runs your whole real estate practice (Dec 2)",
@@ -515,7 +518,7 @@
    "followersNote": "34 subscribers · flat",
    "views": 34,
    "viewsText": null,
-   "viewsLabel": "Subscribers · Studio read Dec 18",
+   "viewsLabel": "Subscribers · Studio read Dec 19",
    "eng": null,
    "posts": null,
    "trend": [
@@ -575,11 +578,12 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "trendLabel": "Estimated Minutes Watched · daily",
    "about": "Shorts post through YouTube Studio while the Postiz connection is down; the 'Selenko Uploads' Google Cloud route is in setup. Designed covers are set manually in Studio.",
-   "note": "YouTube Studio read Dec 18, 2026 (analytics through Dec 17): 34 subscribers flat. Notebook 357 -> 361 views (+4), Whole Loop 156 -> 157; impressions drift Second Brain 1,445 -> 1,448, Notebook 3,665 -> 3,668, Whole Loop 1,213 -> 1,218. Workshop V2 / Recreate / Short 01 not found by Studio title search this sweep — last reads stand, not zeroed. No new comments since Dec 17, 5:37 AM ET; held queue empty.",
+   "note": "YouTube Studio read Dec 19, 2026: 34 subscribers flat. Notebook 361 flat, Grokbot 81 flat, Second Brain 95 flat, Agent 44 flat, Recreate 313 flat, Workshop V2 61 flat, HomeroomRE 4 flat; Whole Loop 157 -> 158. Shorts anomalies flagged unreliable (Whole Loop 223.4%, Agent 1,269.2%, Listing 1,993.6%). NO new comments since Dec 18, 5:37 AM ET; Held queue's newest item is the 4-week-old @retroactive78 comment already reported Nov 21 — nothing new awaiting response.",
    "recent": [
     {
      "t": "HomeroomRE launch video: Ten years of real estate knowledge, packaged into a team that runs your whole real estate practice (Dec 2)",
@@ -602,7 +606,7 @@
     {
      "t": "Whole Loop video: One post isn't one job. It's three. (Nov 18)",
      "when": "Wed, Nov 18",
-     "views": 157,
+     "views": 158,
      "likes": null,
      "comments": null,
      "shares": null,
@@ -627,9 +631,9 @@
    "followers": 147,
    "fDelta": null,
    "followersNote": "147 followers · last verified Nov 6, 2026 (not re-read)",
-   "views": 117,
+   "views": 108,
    "viewsText": null,
-   "viewsLabel": "Impressions (Postiz) · Dec 18",
+   "viewsLabel": "Impressions (Postiz) · Dec 19",
    "eng": null,
    "posts": null,
    "trend": [
@@ -683,7 +687,8 @@
     185,
     168,
     135,
-    117
+    117,
+    108
    ],
    "trendLabel": "Impressions · daily",
    "about": "Evening videos. No thumbnail support through Postiz — the video's own frame carries the cover.",
@@ -734,7 +739,7 @@
   "platform": "Meta (Facebook & Instagram)",
   "status": "Active",
   "since": "Nov 2, 2026",
-  "windowLabel": "Nov 2 – Dec 18, 2026",
+  "windowLabel": "Nov 2 – Dec 19, 2026",
   "spend": 36.32,
   "impressions": 2811,
   "reach": 2371,
@@ -782,19 +787,19 @@
  "site": {
   "sessions": 51,
   "pageViews": 51,
-  "windowLabel": "Nov 3 – Dec 18, 2026",
+  "windowLabel": "Nov 3 – Dec 19, 2026",
   "hostLabel": "trades.selenko.com · GA4",
   "linksEntries": null,
   "signupClicks": null,
   "contactClicks": null,
   "gsc": {
-   "impressions": 13,
+   "impressions": 11,
    "clicks": 0,
-   "windowLabel": "Nov 20 – Dec 18, 2026",
+   "windowLabel": "Nov 21 – Dec 19, 2026",
    "topQuery": "selenko",
-   "topQueryImpressions": 8
+   "topQueryImpressions": 7
   },
-  "note": "Main selenko.com GA4 is stale — the current site build carries no GA4 tag (50 historical sessions, Aug 1 – Nov 5). The Trades property above is the live one. Search Console: 13 impressions · 0 clicks · Nov 20 – Dec 18, 2026 · top query 'selenko' (8 impressions)."
+  "note": "Main selenko.com GA4 is stale — the current site build carries no GA4 tag (50 historical sessions, Aug 1 – Nov 5). The Trades property above is the live one. Search Console: 11 impressions · 0 clicks · Nov 21 – Dec 19, 2026 · top query 'selenko' (7 impressions)."
  },
  "kpis": [
   {
@@ -809,7 +814,7 @@
   },
   {
    "label": "Followers · reported channels",
-   "value": "3,529",
+   "value": "3,528",
    "sub": "only Instagram, LinkedIn — personal, LinkedIn Selenko business page, Facebook Selenko business page, TikTok, YouTube, X reports a count"
   },
   {
