@@ -1,6 +1,6 @@
 {
- "updatedLabel": "Thu, Nov 5, 2026 · 7:42 AM ET",
- "postsDateLabel": "Wednesday, Dec 23",
+ "updatedLabel": "Thu, Nov 5, 2026 · 6:16 AM ET",
+ "postsDateLabel": "Thursday, Dec 24",
  "postsFoot": "Story shares (Instagram/Facebook Stories on Nov 4) are tracked separately and are not credited to these posts' own performance in the ~Nov 13 plan verdict.",
  "channels": [
   {
@@ -10,12 +10,12 @@
    "color": "#d62976",
    "followers": 983,
    "fDelta": null,
-   "followersNote": "983 followers · IG CLI + Metricool read Dec 23, 2026",
-   "views": 137,
+   "followersNote": "983 followers · IG CLI + Metricool read Dec 25, 2026",
+   "views": 945,
    "viewsText": null,
-   "viewsLabel": "Views (Postiz) · Dec 24",
+   "viewsLabel": "Views (Postiz) · Dec 25",
    "eng": null,
-   "posts": 1,
+   "posts": 2,
    "trend": [
     1828,
     2119,
@@ -72,18 +72,28 @@
     175,
     155,
     141,
-    137
+    137,
+    945
    ],
    "trendLabel": "Views · daily",
    "about": "Reels, the morning setup carousel, and Stories. The carousel and the evening video both land here daily; Facebook copies arrive via a manual Instagram share.",
-   "note": "IG CLI read Dec 24, 2026: 983 followers (+1; CLI profile, CLI author field and Metricool all agree — Update 17 gap absent, 29th straight sweep). Post count 557 -> 558. NEW Dec 23 walkthrough reel: 135 views / 95 viewers / 9 likes / 1 comment at ~17h; split 49 follower / 86 non-follower; avg watch 54s, skip rate 52.1%. Dec 14 post 164 flat. No active stories; story shares paused.",
+   "note": "IG CLI read Dec 26, 2026: 983 followers flat, post count 558 flat. Walkthrough reel 189 -> 204 views / 145 viewers / 15 likes / 2 comments / 1 save; split 74 follower / 130 non-follower (63.7% NF); avg watch 43s, skip 51%. Dec 14 post 164 flat. THREE Dec 25 stories active at pull (IG views 96 / 78 / 71, all follower; viewers 83 / 72 / 65) — subjects not identified by the route, no share confirmed, so no post is annotated story-assisted (shares paused).",
    "recent": [
     {
      "t": "HomeroomRE walkthrough video: Chatbots vs AI agents, explained simply (Dec 23)",
      "when": "Wed, Dec 23",
-     "views": 135,
-     "likes": 9,
-     "comments": 1,
+     "views": 204,
+     "likes": 15,
+     "comments": 2,
+     "shares": 0,
+     "saves": 1
+    },
+    {
+     "t": "HomeroomRE walkthrough video: Chatbots vs AI agents, explained simply (Dec 23)",
+     "when": "Wed, Dec 23",
+     "views": 36,
+     "likes": 1,
+     "comments": 0,
      "shares": 0,
      "saves": 0
     },
@@ -104,15 +114,6 @@
      "comments": 0,
      "shares": 0,
      "saves": 0
-    },
-    {
-     "t": "HomeroomRE launch video: Ten years of real estate knowledge, packaged into a team that runs your whole real estate practice (Dec 2)",
-     "when": "Wed, Dec 2",
-     "views": 142,
-     "likes": 2,
-     "comments": 0,
-     "shares": 0,
-     "saves": 1
     }
    ]
   },
@@ -123,21 +124,21 @@
    "color": "#0a66c2",
    "followers": 2090,
    "fDelta": null,
-   "followersNote": "2,090 followers · governing (Metricool shows 2,106 on Dec 23; movement unconfirmed)",
+   "followersNote": "2,090 followers · governing (Metricool shows 2,106 on Dec 25; movement unconfirmed)",
    "views": null,
    "viewsText": "57 posts",
-   "viewsLabel": "Per-post impressions · through Dec 23",
+   "viewsLabel": "Per-post impressions · through Dec 25",
    "eng": null,
    "posts": 3,
    "trend": null,
    "trendLabel": null,
    "about": "Lead surface: the morning carousel and the evening video both post here on production days, as two differentiated posts. Native video uploads only. Postiz returns no analytics for the personal profile — figures are read manually in the LinkedIn app.",
-   "note": "Per-post data from Metricool (period Nov 24–Dec 23), backfilled Dec 24, 2026. NEW rows: Dec 23 walkthrough 58 impressions / 18 video views / 13 viewers; Dec 22 post 203 impressions / 1 reaction (first read). Nov 25 post 101 -> 102, Thanksgiving 45 -> 46 as shown. Decreased as-shown rows NOT overwritten (dashboard keeps governing): HomeroomRE 88 vs 98, Dec 16 post 57 vs 63, Dec 8 native 57 vs 100. Dec 3 post shows 26.18K as displayed (dashboard carries 26,150). Dec 15 rows, Dec 18 skydiving and Models not shown; governing reads stand.",
+   "note": "Metricool period Nov 26–Dec 25, read Dec 26, 2026 (no sync banner on main brand). Walkthrough 72 -> 76 impressions / 24 video views. Dec 22 post 267 -> 274 as shown. Dec 14: 204 flat. Decreased as-shown rows (HomeroomRE 88, Dec 16 57, Dec 8 native 57) keep governing figures per the Update 28 pattern. Postiz LinkedIn personal still empty — not reported.",
    "recent": [
     {
      "t": "HomeroomRE walkthrough video: Chatbots vs AI agents, explained simply (Dec 23)",
      "when": "Wed, Dec 23",
-     "views": 18,
+     "views": 24,
      "likes": null,
      "comments": null,
      "shares": null,
@@ -146,7 +147,7 @@
     {
      "t": "LinkedIn personal post (Dec 22)",
      "when": "Tue, Dec 22",
-     "views": 203,
+     "views": 274,
      "likes": 1,
      "comments": null,
      "shares": null,
@@ -179,10 +180,10 @@
    "color": "#0a66c2",
    "followers": 1,
    "fDelta": null,
-   "followersNote": "1 follower · Metricool read Dec 23, 2026",
-   "views": null,
-   "viewsText": "33 posts",
-   "viewsLabel": "Per-post impressions · through Dec 23",
+   "followersNote": "1 follower · Metricool read Dec 25, 2026",
+   "views": 12,
+   "viewsText": null,
+   "viewsLabel": "Page Views (Postiz) · through Dec 24",
    "eng": null,
    "posts": 1,
    "trend": [
@@ -250,16 +251,17 @@
     0,
     2,
     0,
+    0,
     0
    ],
    "trendLabel": "Page Views · daily",
    "about": "Mirrors the personal profile's production slate — morning carousel and evening video on production days.",
-   "note": "LinkedIn Selenko Page via Metricool Selenko Page brand (period Nov 24–Dec 23), read Dec 24, 2026: 3 rows — NEW Dec 23 walkthrough 15 impressions / 7 video views / 7 viewers (Postiz agrees: 15 impressions / 10 unique), HomeroomRE 5 / 3 flat, Nov 25 structure 3 flat. Summary impressions box showed 22 vs rows summing to 23 — per-post rows govern.",
+   "note": "Metricool Selenko Page brand, period Nov 26–Dec 25, read Dec 26, 2026 (sync banner at start, cleared; values moved during read, final shown values recorded): walkthrough 18 -> 19 impressions / 9 viewers / 9 video views (Postiz 19 imp / 13 unique — viewers differ by route, both recorded), HomeroomRE 5 flat.",
    "recent": [
     {
      "t": "HomeroomRE walkthrough video: Chatbots vs AI agents, explained simply (Dec 23)",
      "when": "Wed, Dec 23",
-     "views": 7,
+     "views": 9,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -299,14 +301,14 @@
    "name": "Facebook Selenko business page",
    "handle": "Selenko Page",
    "color": "#1877f2",
-   "followers": 5,
+   "followers": 6,
    "fDelta": null,
-   "followersNote": "5 followers · Metricool read Dec 23, 2026",
-   "views": 31,
+   "followersNote": "6 followers · Metricool as shown Dec 25, 2026 (was 5)",
+   "views": 15945,
    "viewsText": null,
-   "viewsLabel": "Page views (top post) · FB CLI read Dec 23",
+   "viewsLabel": "Media views (Postiz) · through Dec 26",
    "eng": null,
-   "posts": null,
+   "posts": 1,
    "trend": [
     0,
     0,
@@ -372,43 +374,44 @@
     494,
     1150,
     3274,
-    263
+    3463,
+    296
    ],
    "trendLabel": "Page Impressions · daily",
    "about": "Posts arrive via a manual Instagram share (auto-share is unreliable). Page posts are also shared to the Page's own story.",
-   "note": "FB CLI read Dec 24, 2026 (lifetime, 2 posts in LAST_28D): Dec 14 Page item 18 -> 19 views / 4 unique; HomeroomRE 30 -> 31 / 25 (agrees with Postiz plays 31). Reactions/comments/shares reported 0 on both; saves 0 on both. No new Page posts. Followers 5 per Metricool.",
+   "note": "FB CLI read Dec 26, 2026 (lifetime, 3 posts in LAST_28D): all flat — Dec 24 walkthrough Page reel 6 / 1 unique, Dec 14 item 23 / 4, HomeroomRE 33 / 25 (Postiz plays 33 agrees). Reactions/comments/shares/saves reported 0 on all three. Metricool showed the Page at 6 followers as shown (was 5) — recorded as shown.",
    "recent": [
     {
-     "t": "Facebook personal post: If you've used AI to make website or app show it off in the comment! (Dec 11)",
-     "when": "Fri, Dec 11",
-     "views": 19,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saves": null
-    },
-    {
-     "t": "HomeroomRE launch video: Ten years of real estate knowledge, packaged into a team that runs your whole real estate practice (Dec 2)",
-     "when": "Wed, Dec 2",
-     "views": 32,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saves": null
-    },
-    {
-     "t": "Grokbot structure post: If you're building agents in Grokbot and starting to notice the friction (Nov 25)",
-     "when": "Wed, Nov 25",
-     "views": 20,
+     "t": "HomeroomRE walkthrough video: Chatbots vs AI agents, explained simply (Dec 23)",
+     "when": "Wed, Dec 23",
+     "views": 6,
      "likes": 0,
      "comments": 0,
      "shares": 0,
      "saves": 0
     },
     {
-     "t": "Models post: Every few months a new model ships and everyone scrambles to switch (Nov 21)",
-     "when": "Sat, Nov 21",
-     "views": 16,
+     "t": "Facebook personal post: If you've used AI to make website or app show it off in the comment! (Dec 11)",
+     "when": "Fri, Dec 11",
+     "views": 23,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "saves": null
+    },
+    {
+     "t": "HomeroomRE launch video: Ten years of real estate knowledge, packaged into a team that runs your whole real estate practice (Dec 2)",
+     "when": "Wed, Dec 2",
+     "views": 33,
+     "likes": 0,
+     "comments": null,
+     "shares": null,
+     "saves": null
+    },
+    {
+     "t": "Grokbot structure post: If you're building agents in Grokbot and starting to notice the friction (Nov 25)",
+     "when": "Wed, Nov 25",
+     "views": 20,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -423,10 +426,10 @@
    "color": "#8a8f98",
    "followers": 271,
    "fDelta": null,
-   "followersNote": "271 followers · Metricool read Dec 23, 2026 (as shown)",
-   "views": 6442,
+   "followersNote": "271 followers · Metricool read Dec 25, 2026 (as shown)",
+   "views": 6483,
    "viewsText": null,
-   "viewsLabel": "Account Views (Postiz) · Dec 24",
+   "viewsLabel": "Account Views (Postiz) · Dec 25",
    "eng": null,
    "posts": 1,
    "trend": [
@@ -485,16 +488,17 @@
     6385,
     6387,
     6388,
-    6442
+    6442,
+    6483
    ],
    "trendLabel": "Account Views (Postiz) · daily",
    "about": "Evening videos only, posted as direct posts so a chosen cover frame can be set from the posting sheet's timestamp.",
-   "note": "Followers 271 as shown in Metricool Dec 24, 2026 (+2; page shows 2 new followers). NEW Dec 23 walkthrough: 148 views / 4 likes / 1 share (Postiz governs; Metricool 144 as shown). HomeroomRE 97 flat, Nov 25 structure 141 flat — Metricool's TikTok basis did NOT shift for the older rows this sweep.",
+   "note": "Followers 271 flat (Metricool, Dec 26). Dec 23 walkthrough: 194 -> 205 views / 5 likes / 2 shares (Postiz and Metricool agree). HomeroomRE 97 flat, Nov 25 structure 141 flat (Postiz).",
    "recent": [
     {
      "t": "HomeroomRE walkthrough video: Chatbots vs AI agents, explained simply (Dec 23)",
      "when": "Wed, Dec 23",
-     "views": 155,
+     "views": 205,
      "likes": 5,
      "comments": 0,
      "shares": 2,
@@ -534,12 +538,12 @@
    "name": "YouTube",
    "handle": "@sergeosaulenko",
    "color": "#e62117",
-   "followers": 35,
+   "followers": 36,
    "fDelta": null,
-   "followersNote": "35 subscribers · +1",
-   "views": 35,
+   "followersNote": "36 subscribers · Studio read Dec 26, 2026 (Metricool also 36)",
+   "views": 36,
    "viewsText": null,
-   "viewsLabel": "Subscribers · Studio read Dec 23",
+   "viewsLabel": "Subscribers · Studio Dec 26",
    "eng": null,
    "posts": 1,
    "trend": [
@@ -605,19 +609,20 @@
     0,
     0,
     0,
-    5
+    5,
+    0
    ],
    "trendLabel": "Estimated Minutes Watched · daily",
    "about": "Shorts post through YouTube Studio while the Postiz connection is down; the 'Selenko Uploads' Google Cloud route is in setup. Designed covers are set manually in Studio.",
-   "note": "YouTube Studio read Dec 24, 2026 (analytics through Dec 23): 35 subscribers (+1, gained on the new walkthrough video). NEW Dec 23 Short 'Chatbots vs AI agents (explained simply)' 43 views through Dec 23 / 0.6 watch hrs / 1 like / 1 share / +1 sub (real-time reads at sweep time ran 47-50 views). Whole Loop 160 -> 161, Notebook 361 -> 362, Grokbot 81 -> 82; all other tracked videos flat. No new comments; held queue empty.",
+   "note": "YouTube Studio leg Dec 26, 2026 COMPLETE — the Dec 25 'Verify it's you' block did not recur. Analytics through Dec 25. Walkthrough Short 65 views / 0.8 watch hrs / 36.9% viewed / 2 likes / 2 shares / +2 subs. Notebook 362 flat, Whole Loop 161 -> 162 (duration anomaly flagged unreliable), Grokbot 82 flat, HomeroomRE 4 flat. NO new comments since Dec 24, 5:37 AM ET; Held queue empty — the Dec 24-25 unknown window is now closed as none.",
    "recent": [
     {
      "t": "HomeroomRE walkthrough video: Chatbots vs AI agents, explained simply (Dec 23)",
      "when": "Wed, Dec 23",
-     "views": 43,
-     "likes": 1,
+     "views": 65,
+     "likes": 2,
      "comments": 0,
-     "shares": 1,
+     "shares": 2,
      "saves": null
     },
     {
@@ -641,7 +646,7 @@
     {
      "t": "Whole Loop video: One post isn't one job. It's three. (Nov 18)",
      "when": "Wed, Nov 18",
-     "views": 161,
+     "views": 162,
      "likes": 4,
      "comments": 1,
      "shares": 1,
@@ -659,7 +664,7 @@
    "followersNote": "147 followers · last verified Nov 6, 2026 (not re-read)",
    "views": 34,
    "viewsText": null,
-   "viewsLabel": "Impressions (Postiz) · Dec 24",
+   "viewsLabel": "Impressions (Postiz) · Dec 25",
    "eng": null,
    "posts": null,
    "trend": [
@@ -694,7 +699,7 @@
     592,
     114,
     602,
-    604,
+    0,
     614,
     629,
     607,
@@ -718,11 +723,12 @@
     61,
     34,
     34,
+    34,
     34
    ],
    "trendLabel": "Impressions · daily",
    "about": "Evening videos. No thumbnail support through Postiz — the video's own frame carries the cover.",
-   "note": "Postiz per-post read Dec 24, 2026: HomeroomRE leg 18 impressions flat. The Dec 23 walkthrough group has no X leg in Postiz. Follower count not re-read (last verified 147, Nov 6).",
+   "note": "Postiz per-post read Dec 26, 2026: HomeroomRE leg 18 impressions flat. No X leg for the walkthrough group. Follower count not re-read (last verified 147, Nov 6).",
    "recent": [
     {
      "t": "HomeroomRE launch video: Ten years of real estate knowledge, packaged into a team that runs your whole real estate practice (Dec 2)",
@@ -746,7 +752,7 @@
      "t": "Models post: Every few months a new model ships and everyone scrambles to switch (Nov 21)",
      "when": "Sat, Nov 21",
      "views": 27,
-     "likes": 2,
+     "likes": 1,
      "comments": 1,
      "shares": 0,
      "saves": 0
@@ -763,62 +769,13 @@
    ]
   }
  ],
- "posts": [
-  {
-   "id": "s70-293",
-   "time": null,
-   "title": "HomeroomRE walkthrough video: Chatbots vs AI agents, explained simply (Dec 23)",
-   "channel": "instagram",
-   "channelLabel": "Instagram",
-   "format": "video",
-   "views": 135,
-   "impressions": null,
-   "likes": 9,
-   "comments": 1,
-   "shares": 0,
-   "saves": 0,
-   "url": "https://www.instagram.com/reel/DhTjA7oRG7V/",
-   "note": "HL-WALKTHROUGH-1223, the Dec 23 exception to the posting hold. First analytics read Dec 24 sweep at ~17h: IG reel 135 views / 95 viewers / 9 likes / 1 comment, split 49 follower / 86 non-follower; avg watch 54s on 2:55, skip rate 52.1%. TikTok 148 (Postiz governs; Metricool 144 as shown). LinkedIn personal 58 impressions / 18 video views / 13 viewers (Metricool; Postiz empty). LinkedIn Page 15 impressions / 10 unique. Facebook Profile 605 views / 485 viewers / 6 reactions / 6 shares, 28.6% follower / 71.4% non-follower; no separate IG figure on its detail page. YouTube Short 43 views through D"
-  },
-  {
-   "id": "s70-294",
-   "time": null,
-   "title": "HomeroomRE walkthrough video: Chatbots vs AI agents, explained simply (Dec 23)",
-   "channel": "tiktok",
-   "channelLabel": "TikTok",
-   "format": "video",
-   "views": 155,
-   "impressions": null,
-   "likes": 5,
-   "comments": 0,
-   "shares": 2,
-   "saves": null,
-   "url": "https://www.tiktok.com/@serge.osaulenko/video/7722601798455872781",
-   "note": "HL-WALKTHROUGH-1223, the Dec 23 exception to the posting hold. First analytics read Dec 24 sweep at ~17h: IG reel 135 views / 95 viewers / 9 likes / 1 comment, split 49 follower / 86 non-follower; avg watch 54s on 2:55, skip rate 52.1%. TikTok 148 (Postiz governs; Metricool 144 as shown). LinkedIn personal 58 impressions / 18 video views / 13 viewers (Metricool; Postiz empty). LinkedIn Page 15 impressions / 10 unique. Facebook Profile 605 views / 485 viewers / 6 reactions / 6 shares, 28.6% follower / 71.4% non-follower; no separate IG figure on its detail page. YouTube Short 43 views through D"
-  },
-  {
-   "id": "s70-296",
-   "time": null,
-   "title": "HomeroomRE walkthrough video: Chatbots vs AI agents, explained simply (Dec 23)",
-   "channel": "linkedin-page",
-   "channelLabel": "LinkedIn Page",
-   "format": "video",
-   "views": 7,
-   "impressions": 15,
-   "likes": 0,
-   "comments": 0,
-   "shares": 0,
-   "saves": null,
-   "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541603648829562880",
-   "note": "HL-WALKTHROUGH-1223, the Dec 23 exception to the posting hold. First analytics read Dec 24 sweep at ~17h: IG reel 135 views / 95 viewers / 9 likes / 1 comment, split 49 follower / 86 non-follower; avg watch 54s on 2:55, skip rate 52.1%. TikTok 148 (Postiz governs; Metricool 144 as shown). LinkedIn personal 58 impressions / 18 video views / 13 viewers (Metricool; Postiz empty). LinkedIn Page 15 impressions / 10 unique. Facebook Profile 605 views / 485 viewers / 6 reactions / 6 shares, 28.6% follower / 71.4% non-follower; no separate IG figure on its detail page. YouTube Short 43 views through D"
-  }
- ],
+ "posts": [],
  "campaign": {
   "name": "HVAC Gap Check Test (Traffic)",
   "platform": "Meta (Facebook & Instagram)",
   "status": "Active",
   "since": "Nov 2, 2026",
-  "windowLabel": "Nov 2, 2026 – Dec 24, 2026",
+  "windowLabel": "Nov 2, 2026 – Dec 26, 2026",
   "spend": 36.32,
   "impressions": 2811,
   "reach": 2371,
@@ -872,13 +829,13 @@
   "signupClicks": null,
   "contactClicks": null,
   "gsc": {
-   "impressions": 8,
+   "impressions": 6,
    "clicks": 0,
-   "windowLabel": "Nov 26 – Dec 24, 2026",
+   "windowLabel": "Nov 28 – Dec 26, 2026",
    "topQuery": "selenko",
-   "topQueryImpressions": 3
+   "topQueryImpressions": 1
   },
-  "note": "Main selenko.com GA4 is stale — the current site build carries no GA4 tag (50 historical sessions, Aug 1 – Nov 5). The Trades property above is the live one. Search Console: 8 impressions · 0 clicks · Nov 26 – Dec 24, 2026 · top query 'selenko' (3 impressions)."
+  "note": "Main selenko.com GA4 is stale — the current site build carries no GA4 tag (50 historical sessions, Aug 1 – Nov 5). The Trades property above is the live one. Search Console: 6 impressions · 0 clicks · Nov 28 – Dec 26, 2026 · top query 'selenko' (1 impressions)."
  },
  "kpis": [
   {
@@ -888,12 +845,12 @@
   },
   {
    "label": "Engagement · latest posts",
-   "value": "17",
-   "sub": "likes, comments, shares &amp; saves · reported on 3 of 3 legs"
+   "value": "0",
+   "sub": "likes, comments, shares &amp; saves · reported on 0 of 0 legs"
   },
   {
    "label": "Followers · reported channels",
-   "value": "3,532",
+   "value": "3,534",
    "sub": "only Instagram, LinkedIn — personal, LinkedIn Selenko business page, Facebook Selenko business page, TikTok, YouTube, X reports a count"
   },
   {
